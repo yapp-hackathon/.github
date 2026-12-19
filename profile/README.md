@@ -6,6 +6,10 @@
 
 **YAPP × goorm 2026 얍커톤 · 23팀** &nbsp;·&nbsp; 키워드 `크리스마스` `솔로`
 
+### [▶ 바로 써 보기 · srrrr-chat.vercel.app](https://srrrr-chat.vercel.app/)
+
+<sub>로그인 없이 열려요. 폰에서 열면 앱처럼 보여요.</sub>
+
 </div>
 
 ## 스르륵
@@ -14,11 +18,11 @@
 
 - **취향을 고르면 맞는 캐릭터를 추천해요.** 성별 · 선호 취향 · 키워드 세 가지만 고르면 돼요.
 - **대화는 장면에서 시작해요.** 겨울밤 천문대 옥상, 별을 보여 주겠다던 천문학자 루나가 기다리고 있어요.
-- **대화를 남겨요.** 캐릭터와 나란히 네컷 사진을 찍고, 나눈 대화로 웹툰을 만들어요.
+- **대화를 남겨요.** 캐릭터와 나란히 네컷 사진을 찍고, 나눈 대화로 웹툰을 만들어요. 만든 것은 보관함에 모여요.
 
 | 키워드 | 서비스의 어디에 있나 |
 | --- | --- |
-| 크리스마스 | 선물로 받는 무료 크레딧, 양말 · 선물 상자 모양의 크레딧, 캐릭터와 찍는 크리스마스 네컷 |
+| 크리스마스 | 홈의 크리스마스 이벤트(선물로 받는 무료 크레딧), 양말 · 선물 상자 모양의 크레딧, 캐릭터와 찍는 크리스마스 네컷, 키링 이벤트 |
 | 솔로 | 혼자 보내는 크리스마스에 약속 상대가 되어 주는 캐릭터. "혼자여도 크리스마스 네컷은 같이 찍어요" |
 
 ## 사용자 흐름
@@ -30,8 +34,9 @@ flowchart LR
   C --> D[채팅방]
   D --> E[캐릭터 네컷]
   D --> F[웹툰 만들기]
-  E --> G[공유]
-  F --> G
+  E --> I[보관함]
+  F --> I
+  I --> G[공유]
   B --> H[크레딧 충전]
 
   classDef todo stroke-dasharray: 4 4
@@ -44,14 +49,14 @@ flowchart LR
 
 | | |
 | --- | --- |
-| 데모 | _(배포 주소가 정해지면 채워요)_ |
-| 발표 자료 | _(준비 중)_ |
+| 데모 | https://srrrr-chat.vercel.app/ |
+| 저장소 | [yapp-hackathon/character-chat-web](https://github.com/yapp-hackathon/character-chat-web) |
 
 ## 저장소
 
 | 저장소 | 내용 | 스택 |
 | --- | --- | --- |
-| `character-chat-web` <sub>(지금은 비공개)</sub> | 스르륵 웹뷰 프론트엔드 | Vite · React 19 · TypeScript · Tailwind CSS v4 · React Router |
+| [character-chat-web](https://github.com/yapp-hackathon/character-chat-web) | 스르륵 웹뷰 프론트엔드. 화면별 현황과 미리보기는 README 에 있어요 | Vite · React 19 · TypeScript · Tailwind CSS v4 · React Router · Vercel |
 
 ## 팀
 
